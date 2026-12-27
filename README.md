@@ -47,4 +47,3 @@ I like taking products from idea to production: the API, the agent, the deploy p
 
 - 🥈 **1st Runner-up**, HackInvoverse, Hansraj College, University of Delhi (900+ teams)
 - 🏅 **Top 10**, HackWithMAIT 6.0 (3,000+ teams)
-- ⭐ **Performance Bonus (FY26)**, ThirtySignals: the only intern awarded
