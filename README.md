@@ -1,10 +1,10 @@
 # Hi, I'm Ricky Saha 👋
 
-**SDE-1 at [ThirtySignals](https://thirtysignals.com)**, building AI agents, backend systems and the cloud infrastructure they run on. Based in Gurugram, India.
+**SDE 1 at [ThirtySignals](https://thirtysignals.com)** in Gurugram, India. I work on AI agents, backend services and cloud infrastructure.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rickysaha.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ricky-saha/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saharicky20@gmail.com) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/rickysahaaaa)
 
-I like taking products from idea to production: the API, the agent, the deploy pipeline and the infrastructure underneath. Most of my recent work is in company repositories, so here is the short version.
+My day-to-day work is Node.js and Python services, Temporal workflows, Firecracker microVMs, and Terraform on AWS and Azure. Most of that code is in private company repos, so I've described it below.
 
 ## What I've been building
 
@@ -36,7 +36,7 @@ I like taking products from idea to production: the API, the agent, the deploy p
 
 | Role | Company | When |
 | :-- | :-- | :-- |
-| **SDE-1** | ThirtySignals | Apr 2026 – Present |
+| **SDE 1** | ThirtySignals | Apr 2026 – Present |
 | **SDE Intern** | ThirtySignals | Dec 2025 – Mar 2026 |
 | **Node.js Developer Intern** | ITIO Innovex | Sep 2025 – Nov 2025 |
 | **Full Stack Developer Intern** | Sponsogram | Jul 2024 – Aug 2024 |
