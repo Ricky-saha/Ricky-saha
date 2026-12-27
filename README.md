@@ -1,83 +1,50 @@
+# Hi, I'm Ricky Saha 👋
 
-# Hi there! 👋 I'm Ricky Saha
+**SDE-1 at [ThirtySignals](https://thirtysignals.com)**, building AI agents, backend systems and the cloud infrastructure they run on. Based in Gurugram, India.
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Ricky-saha&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-streak-stats-phi-opal.vercel.app/?user=Ricky-saha&theme=radical&hide_border=false"/>
-  <img height="180em" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Ricky-saha&layout=compact&langs_count=7&theme=radical"/>
-</div>
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=vercel&logoColor=white)](https://rickysaha.vercel.app) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/ricky-saha/) [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saharicky20@gmail.com) [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/rickysahaaaa)
 
----
+I like taking products from idea to production: the API, the agent, the deploy pipeline and the infrastructure underneath. Most of my recent work is in company repositories, so here is the short version.
 
-## 🎓 About Me
+## What I've been building
 
-- 🎓 Final Year Student at Maharaja Surajmal Institute of Technology
-- 🚀 Passionate Web Developer and Aspiring Security Analyst
-- 🔍 Open to Internship Opportunities:
-  - Software Development Engineer (SDE)
-  - Security Operations Center (SOC) Analyst
-- ✨ Always learning and building new things
+- **[Iris Lite](https://github.com/irisworks/iris-lite)** (open source): a serverless AI agent on Cloudflare Workers and Durable Objects. I co-develop it, including MCP over Streamable HTTP, AES-GCM encrypted secrets and a one-command installer.
+- **Iris Cloud**: a multi-tenant AI agent platform where every user gets an isolated Firecracker microVM. Pre-warmed root disks cut cold boots after a deploy by up to 2 minutes.
+- **Healthcare payments fraud detection**: a Next.js platform backed by 6 Node.js microservices and 12 durable Temporal workflows.
+- **[Drops](https://gotixi.com/drops)**: a flight deals product with an AI pipeline that turns text, screenshots and Google Flights links into structured deals.
+- **CI/CD and cloud**: GitHub Actions pipelines behind 1,100+ deployments (130+ to production), and 4 products running on AWS and Azure.
 
----
+## Tech stack
 
-## 🛠️ Tech Stack
+<p>
+  <img alt="TypeScript, JavaScript, Python, C++, Node.js, Express, FastAPI, Next.js, React, Astro, Tailwind CSS, PostgreSQL, MySQL, MongoDB, AWS, Azure, Cloudflare, Terraform, Docker, Nginx, GitHub Actions, Prometheus, Grafana" src="https://skillicons.dev/icons?i=ts,js,py,cpp,nodejs,express,fastapi,nextjs,react,astro,tailwind,postgres,mysql,mongodb,aws,azure,cloudflare,terraform,docker,nginx,githubactions,prometheus,grafana&perline=12">
+</p>
 
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express.js](https://img.shields.io/badge/-Express.js-000000?style=flat-square&logo=express)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/-Tailwind%20CSS-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-![Material-UI](https://img.shields.io/badge/-Material--UI-0081CB?style=flat-square&logo=material-ui)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma)
-![Socket.io](https://img.shields.io/badge/-Socket.io-010101?style=flat-square&logo=socket.io)
-![SCSS](https://img.shields.io/badge/-SCSS-CC6699?style=flat-square&logo=sass&logoColor=white)
-![Zustand](https://img.shields.io/badge/-Zustand-FF4154?style=flat-square&logo=react&logoColor=white)
+**Also:** LangGraph, MCP, LiteLLM, Langfuse, Azure OpenAI, Amazon Bedrock, Temporal, Fastify, Socket.io, DuckDB
 
----
+## Projects
 
-## 💼 Featured Projects
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[JeevanCare](https://github.com/Ricky-saha/JeevanCare)** · [live](https://jeevancare.vercel.app) | Telemedicine platform with patient, doctor and admin portals, video calls, payments and prescriptions | React, Node.js, MongoDB, Razorpay |
+| **[PII Detection and Protection](https://github.com/Ricky-saha/PII_DETECTION_AND_PROTECTION_SYSTEM)** 🥈 | Finds Aadhaar, PAN and other IDs in documents and masks what the user chooses. HackInvoverse 1st Runner-up | Python, React, Node.js, MongoDB |
+| **[Welth](https://github.com/Ricky-saha/Welth)** | Personal finance manager with AI receipt scanning and monthly insights | Next.js, Prisma, Supabase, Gemini |
+| **[PropertyPlus](https://github.com/Ricky-saha/PropertyPlus)** | Real estate platform connecting buyers and owners, with real-time chat | React, Node.js, Prisma, Socket.io |
+| **[TaxCalculator](https://github.com/Ricky-saha/TaxCalculator)** · [live](https://taxcalculator-two.vercel.app) | Compares Indian income tax under the old and new regimes | React |
 
-### [![JeevanCare](https://github-readme-stats.vercel.app/api/pin/?username=Ricky-saha&repo=JeevanCare&theme=radical)](https://github.com/Ricky-saha/JeevanCare)
+## Experience
 
-- Full-stack healthcare platform with secure video consultations
-- Integrated Razorpay, ZeoCloud SDK, RESTful APIs, and digital prescriptions
+| Role | Company | When |
+| :-- | :-- | :-- |
+| **SDE-1** | ThirtySignals | Apr 2026 – Present |
+| **SDE Intern** | ThirtySignals | Dec 2025 – Mar 2026 |
+| **Node.js Developer Intern** | ITIO Innovex | Sep 2025 – Nov 2025 |
+| **Full Stack Developer Intern** | Sponsogram | Jul 2024 – Aug 2024 |
 
-### [![Welth](https://github-readme-stats.vercel.app/api/pin/?username=Ricky-saha&repo=Welth&theme=radical)](https://github.com/Ricky-saha/Welth)
+🎓 B.Tech in Electronics and Communication Engineering, Maharaja Surajmal Institute of Technology, 2026
 
-- Personal finance manager using Clerk, Gemini AI, Supabase, Prisma
-- AI-based receipt logging, dashboard insights, and background automation
+## Highlights
 
-### [![PII DETECTION AND PROTECTION SYSTEM](https://github-readme-stats.vercel.app/api/pin/?username=Ricky-saha&repo=PII_DETECTION_AND_PROTECTION_SYSTEM&theme=radical)](https://github.com/Ricky-saha/PII_DETECTION_AND_PROTECTION_SYSTEM)
-
-- Detects and masks Aadhaar, PAN, DL from documents using Python
-- React frontend, AES encryption, Cloudinary + 2FA, planned blockchain audit
-
-### [![PropertyPlus](https://github-readme-stats.vercel.app/api/pin/?username=Ricky-saha&repo=PropertyPlus&theme=radical)](https://github.com/Ricky-saha/PropertyPlus)
-
-- Real estate MERN app with chat, real-time notifications, image handling, and Prisma DB
-
-### [![StudyNotion](https://github-readme-stats.vercel.app/api/pin/?username=Ricky-saha&repo=StudyNotion&theme=radical)](https://github.com/Ricky-saha/StudyNotion)
-
-- EdTech platform with course builder, payment, tracking, video content, and rich editor
-
-### [![Tax Calculator](https://github-readme-stats.vercel.app/api/pin/?username=Ricky-saha&repo=TaxCalculator&theme=radical)](https://github.com/Ricky-saha/TaxCalculator)
-
-- Indian income tax calculator comparing old/new regimes with detailed breakdown and reports  
-- Live demo: [returnright.vercel.app](https://returnright.vercel.app)
-
----
-
-## 📫 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ricky-saha/)
-[![Twitter](https://img.shields.io/badge/-Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white)](https://x.com/saha__ricky)
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ricky-saha&color=blueviolet" alt="Profile Views" />
-</div>
+- 🥈 **1st Runner-up**, HackInvoverse, Hansraj College, University of Delhi (900+ teams)
+- 🏅 **Top 10**, HackWithMAIT 6.0 (3,000+ teams)
+- ⭐ **Performance Bonus (FY26)**, ThirtySignals: the only intern awarded
